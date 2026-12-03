@@ -144,3 +144,18 @@ header.hero.compact{padding:56px 0 48px}
 .card.repo .chips{margin-top:auto}
 .card.repo .chips span{font-size:12px;padding:3px 10px}
 .card.repo .acoes{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+
+/* ===== Menu: lista suspensa de Projetos ===== */
+nav .links{overflow:visible}
+.dd{position:relative}
+.dd summary{list-style:none;cursor:pointer;color:var(--muted);white-space:nowrap}
+.dd summary::-webkit-details-marker{display:none}
+.dd summary::after{content:" \25BE";font-size:.8em}
+.dd summary:hover,.dd[open] summary{color:var(--accent)}
+.dd.atual summary{color:var(--accent);font-weight:600}
+.dd .submenu{position:absolute;top:calc(100% + 14px);left:-14px;min-width:290px;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 32px rgba(0,0,0,.14);padding:8px;display:flex;flex-direction:column;z-index:30}
+nav .links .dd .submenu a{padding:9px 12px;border-radius:8px;color:var(--text);white-space:normal;font-weight:600}
+nav .links .dd .submenu a:hover,nav .links .dd .submenu a[aria-current="page"]{background:var(--accent-2);color:var(--accent)}
+.dd .submenu small{display:block;color:var(--muted);font-size:12px;font-weight:400;margin-top:2px}
+@media(max-width:820px){nav .wrap{flex-direction:column;align-items:flex-start;height:auto;padding-top:10px;padding-bottom:10px;gap:6px}nav .links{width:100%;flex-wrap:wrap;gap:6px 14px}}
+@media(max-width:640px){.dd .submenu{left:-8px;min-width:260px}}

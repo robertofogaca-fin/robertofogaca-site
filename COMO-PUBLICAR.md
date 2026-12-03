@@ -99,3 +99,16 @@ Botões de temas sem nenhum artigo ficam escondidos automaticamente.
   Imagens verticais, como a capa de um carrossel, aparecem cortadas.
 - Depois de publicar, cole o link em https://www.linkedin.com/post-inspector/
   e clique em **Inspect**. Isso também força o LinkedIn a atualizar a prévia.
+
+## Atualizar o painel das instituições de pagamento
+
+A página `painel.html` é gerada pelo repositório `painel-saude-financeira-bcb`
+(não edite à mão). Quando sair uma data-base nova do IF.data:
+
+1. No repositório do painel: `python src/gerar_pagina_site.py`
+2. Copie `site/painel.html` para a pasta `public/` deste repositório.
+3. Salve (commit) no GitHub. O Cloudflare publica sozinho.
+
+O item "Projetos" do menu é uma lista suspensa (painel e projetos do GitHub),
+igual em todas as páginas. Ao criar uma página
+nova, copie o menu de uma página existente.
