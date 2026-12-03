@@ -107,7 +107,11 @@ A página `painel.html` é gerada pelo repositório `painel-saude-financeira-bcb
 
 1. No repositório do painel: `python src/gerar_pagina_site.py`
 2. Copie `site/painel.html` para a pasta `public/` deste repositório.
-3. Salve (commit) no GitHub. O Cloudflare publica sozinho.
+3. Copie o relatório `relatorios/panorama_ips_AAAAMM.pdf` do painel para `public/downloads/`.
+   O botão "Relatório do trimestre (PDF)" da página do painel aponta para ele.
+4. Em `materiais.html`, duplique o card do panorama no topo da lista, trocando a
+   data-base no título e o nome do arquivo no botão.
+5. Salve (commit) no GitHub. O Cloudflare publica sozinho.
 
 O item "Projetos" do menu é uma lista suspensa (painel e projetos do GitHub),
 igual em todas as páginas. Ao criar uma página
